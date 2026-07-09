@@ -1,4 +1,4 @@
-{% set version = "2.5.0" %}
+{% set version = "2.5.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/did_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/did/did_{{ version }}.tar.gz
-  sha256: 86dacb6c718d609cb0fe73b263171c246dbdaac46924ae8c841645ee9977a843
+  sha256: d8c09312fff542324640835912cc77de000a705a171288d1738c4a8efc9bbc72
 
 build:
   number: 0
