@@ -3,7 +3,7 @@
 
 package:
   name: r-did
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d8c09312fff542324640835912cc77de000a705a171288d1738c4a8efc9bbc72
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
